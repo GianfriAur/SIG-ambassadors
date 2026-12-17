@@ -1,6 +1,6 @@
 # New PHP repositories on GitHub, year by year
 
-**collected: 2026-12-15, last column on 2026-12-16. 2026 is a partial year**
+**collected: 2026-12-16. 2026 is a partial year, counted to 15 December**
 
 **Question:** how many PHP repositories are created on GitHub each year, how many of them have been abandoned, and how many have gone twelve months without a push?
 
@@ -25,31 +25,31 @@ The 2015 row therefore describes the repositories born in 2015. It does not say 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2008 | 699 | 94 | 13.45% | 593 | 84.84% | 12 | 1.72% | 286 | 40.92% |
 | 2009 | 3,855 | 536 | 13.90% | 3,239 | 84.02% | 80 | 2.08% | 1,959 | 50.82% |
-| 2010 | 11,800 | 1,485 | 12.58% | 10,070 | 85.34% | 245 | 2.08% | 6,604 | 55.97% |
-| 2011 | 29,498 | 3,322 | 11.26% | 25,570 | 86.68% | 606 | 2.05% | 17,410 | 59.02% |
-| 2012 | 58,968 | 5,400 | 9.16% | 52,198 | 88.52% | 1,370 | 2.32% | 37,288 | 63.23% |
-| 2013 | 99,735 | 8,203 | 8.22% | 89,608 | 89.85% | 1,924 | 1.93% | 67,883 | 68.06% |
-| 2014 | 144,492 | 9,026 | 6.25% | 132,585 | 91.76% | 2,881 | 1.99% | 103,121 | 71.37% |
-| 2015 | 218,927 | 26,959 | 12.31% | 187,791 | 85.78% | 4,177 | 1.91% | 167,413 | 76.47% |
-| 2016 | 262,459 | 11,462 | 4.37% | 245,947 | 93.71% | 5,050 | 1.92% | 203,964 | 77.71% |
-| 2017 | 346,762 | 11,966 | 3.45% | 313,123 | 90.30% | 21,673 | 6.25% | 266,390 | 76.82% |
-| 2018 | 373,801 | 11,257 | 3.01% | 355,449 | 95.09% | 7,095 | 1.90% | 309,033 | 82.67% |
-| 2019 | 386,488 | 10,944 | 2.83% | 365,729 | 94.63% | 9,815 | 2.54% | 259,779 | 67.22% |
-| 2020 | 459,119 | 10,026 | 2.18% | 436,955 | 95.17% | 12,138 | 2.64% | 312,902 | 68.15% |
-| 2021 | 523,861 | 7,395 | 1.41% | 504,920 | 96.38% | 11,546 | 2.20% | 453,053 | 86.48% |
-| 2022 | 542,677 | 6,133 | 1.13% | 523,274 | 96.42% | 13,270 | 2.45% | 474,072 | 87.36% |
-| 2023 | 644,316 | 5,372 | 0.83% | 621,278 | 96.42% | 17,667 | 2.74% | 571,420 | 88.69% |
-| 2024 | 779,648 | 6,236 | 0.80% | 740,677 | 95.00% | 32,735 | 4.20% | 699,189 | 89.68% |
-| 2025 | 782,129 | 3,927 | 0.50% | 667,335 | 85.32% | 110,867 | 14.18% | 669,996 | 85.66% |
-| 2026 (to 15 December) | 924,425 | 2,641 | 0.29% | 331 | 0.04% | 921,457 | 99.68% | n/a | n/a |
+| 2010 | 11,800 | 1,486 | 12.59% | 10,068 | 85.32% | 246 | 2.08% | 6,604 | 55.97% |
+| 2011 | 29,498 | 3,323 | 11.27% | 25,568 | 86.68% | 607 | 2.06% | 17,410 | 59.02% |
+| 2012 | 58,964 | 5,406 | 9.17% | 52,187 | 88.51% | 1,371 | 2.33% | 37,287 | 63.24% |
+| 2013 | 99,724 | 8,213 | 8.24% | 89,584 | 89.83% | 1,927 | 1.93% | 67,883 | 68.07% |
+| 2014 | 144,477 | 9,027 | 6.25% | 132,567 | 91.76% | 2,883 | 2.00% | 103,119 | 71.37% |
+| 2015 | 218,907 | 26,967 | 12.32% | 187,756 | 85.77% | 4,184 | 1.91% | 167,405 | 76.47% |
+| 2016 | 262,434 | 11,467 | 4.37% | 245,908 | 93.70% | 5,059 | 1.93% | 203,960 | 77.72% |
+| 2017 | 346,733 | 11,975 | 3.45% | 313,073 | 90.29% | 21,685 | 6.25% | 266,381 | 76.83% |
+| 2018 | 373,758 | 11,275 | 3.02% | 355,377 | 95.08% | 7,106 | 1.90% | 309,020 | 82.68% |
+| 2019 | 386,440 | 10,960 | 2.84% | 365,655 | 94.62% | 9,824 | 2.54% | 259,771 | 67.22% |
+| 2020 | 459,000 | 10,060 | 2.19% | 436,801 | 95.16% | 12,139 | 2.64% | 312,880 | 68.17% |
+| 2021 | 523,779 | 7,403 | 1.41% | 504,825 | 96.38% | 11,551 | 2.21% | 453,023 | 86.49% |
+| 2022 | 542,618 | 6,142 | 1.13% | 523,203 | 96.42% | 13,273 | 2.45% | 474,057 | 87.36% |
+| 2023 | 644,233 | 5,382 | 0.84% | 621,150 | 96.42% | 17,701 | 2.75% | 571,406 | 88.70% |
+| 2024 | 779,519 | 6,243 | 0.80% | 740,518 | 95.00% | 32,758 | 4.20% | 699,168 | 89.69% |
+| 2025 | 781,957 | 3,938 | 0.50% | 667,147 | 85.32% | 110,872 | 14.18% | 669,938 | 85.67% |
+| 2026 (to 15 December) | 925,373 | 2,623 | 0.28% | 331 | 0.04% | 922,419 | 99.68% | n/a | n/a |
 
-The number of new PHP repositories has gone up every year. 2026 passed 2025 with two weeks still to go: 924,425 against 782,129, or 18.2% more.
+The number of new PHP repositories has gone up every year. 2026 passed 2025 with two weeks still to go: 925,373 against 781,957, or 18.3% more.
 
-Between 2008 and 2024 there were 4,887,105 new repositories. Today 94.31% of them are quiet, 2.91% are active and 2.78% are archived.
+Between 2008 and 2024 there were 4,886,438 new repositories. Today 94.30% of them are quiet, 2.91% are active and 2.78% are archived.
 
-Archiving is rare, and the older years have more of it: 13.45% for 2008, 0.80% for 2024. 2015 is out of line with the years around it, at 12.31%. In the active column the same is true of 2017, at 6.25%.
+Archiving is rare, and the older years have more of it: 13.45% for 2008, 0.80% for 2024. 2015 is out of line with the years around it, at 12.32%. In the active column the same is true of 2017, at 6.25%.
 
-Most repositories stop in their first year. Of those created between 2008 and 2024, 3,951,766 had their last push in the year of creation, which is 80.86%. For 2024 they are 699,189 out of 779,648, or 89.68%: these became inactive in 2025 and have had no push since. The share was 40.92% for 2008. 2019 and 2020 are lower than the years around them, at 67.22% and 68.15%.
+Most repositories stop in their first year. Of those created between 2008 and 2024, 3,951,619 had their last push in the year of creation, which is 80.87%. For 2024 they are 699,168 out of 779,519, or 89.69%: these became inactive in 2025 and have had no push since. The share was 40.92% for 2008. 2019 and 2020 are lower than the years around them, at 67.22% and 68.17%.
 
 ## Repositories with at least 10 stars
 
@@ -57,33 +57,33 @@ Most repositories stop in their first year. Of those created between 2008 and 20
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2008 | 148 | 30 | 20.27% | 111 | 75.00% | 7 | 4.73% | 24 | 16.22% |
 | 2009 | 747 | 151 | 20.21% | 537 | 71.89% | 59 | 7.90% | 129 | 17.27% |
-| 2010 | 1,842 | 391 | 21.23% | 1,281 | 69.54% | 170 | 9.23% | 329 | 17.86% |
-| 2011 | 3,393 | 661 | 19.48% | 2,338 | 68.91% | 394 | 11.61% | 513 | 15.12% |
-| 2012 | 4,811 | 936 | 19.46% | 3,232 | 67.18% | 643 | 13.37% | 716 | 14.88% |
-| 2013 | 6,088 | 1,043 | 17.13% | 4,133 | 67.89% | 912 | 14.98% | 894 | 14.68% |
-| 2014 | 6,521 | 1,058 | 16.22% | 4,391 | 67.34% | 1,072 | 16.44% | 914 | 14.02% |
-| 2015 | 7,453 | 1,221 | 16.38% | 4,771 | 64.01% | 1,461 | 19.60% | 1,094 | 14.68% |
-| 2016 | 7,502 | 1,138 | 15.17% | 4,874 | 64.97% | 1,490 | 19.86% | 1,188 | 15.84% |
-| 2017 | 7,514 | 961 | 12.79% | 4,948 | 65.85% | 1,605 | 21.36% | 1,389 | 18.49% |
-| 2018 | 6,508 | 797 | 12.25% | 4,223 | 64.89% | 1,488 | 22.86% | 1,337 | 20.54% |
-| 2019 | 5,818 | 659 | 11.33% | 3,540 | 60.85% | 1,619 | 27.83% | 1,056 | 18.15% |
-| 2020 | 5,548 | 477 | 8.60% | 3,434 | 61.90% | 1,637 | 29.51% | 1,085 | 19.56% |
-| 2021 | 4,001 | 301 | 7.52% | 2,420 | 60.48% | 1,280 | 31.99% | 922 | 23.04% |
-| 2022 | 3,517 | 230 | 6.54% | 1,977 | 56.21% | 1,310 | 37.25% | 881 | 25.05% |
-| 2023 | 3,308 | 163 | 4.93% | 1,837 | 55.53% | 1,308 | 39.54% | 1,103 | 33.34% |
-| 2024 | 2,523 | 98 | 3.88% | 1,206 | 47.80% | 1,219 | 48.32% | 795 | 31.51% |
-| 2025 | 2,267 | 76 | 3.35% | 792 | 34.94% | 1,399 | 61.71% | 828 | 36.52% |
-| 2026 (to 15 December) | 1,743 | 26 | 1.49% | 0 | 0.00% | 1,717 | 98.51% | n/a | n/a |
+| 2010 | 1,842 | 392 | 21.28% | 1,279 | 69.44% | 171 | 9.28% | 329 | 17.86% |
+| 2011 | 3,393 | 661 | 19.48% | 2,337 | 68.88% | 395 | 11.64% | 513 | 15.12% |
+| 2012 | 4,811 | 936 | 19.46% | 3,231 | 67.16% | 644 | 13.39% | 716 | 14.88% |
+| 2013 | 6,088 | 1,046 | 17.18% | 4,129 | 67.82% | 913 | 15.00% | 894 | 14.68% |
+| 2014 | 6,521 | 1,058 | 16.22% | 4,389 | 67.31% | 1,074 | 16.47% | 914 | 14.02% |
+| 2015 | 7,453 | 1,225 | 16.44% | 4,764 | 63.92% | 1,464 | 19.64% | 1,094 | 14.68% |
+| 2016 | 7,502 | 1,138 | 15.17% | 4,872 | 64.94% | 1,492 | 19.89% | 1,188 | 15.84% |
+| 2017 | 7,513 | 963 | 12.82% | 4,941 | 65.77% | 1,609 | 21.42% | 1,389 | 18.49% |
+| 2018 | 6,506 | 799 | 12.28% | 4,215 | 64.79% | 1,492 | 22.93% | 1,337 | 20.55% |
+| 2019 | 5,818 | 661 | 11.36% | 3,536 | 60.78% | 1,621 | 27.86% | 1,056 | 18.15% |
+| 2020 | 5,548 | 482 | 8.69% | 3,427 | 61.77% | 1,639 | 29.54% | 1,085 | 19.56% |
+| 2021 | 4,000 | 301 | 7.53% | 2,418 | 60.45% | 1,281 | 32.02% | 922 | 23.05% |
+| 2022 | 3,518 | 230 | 6.54% | 1,978 | 56.23% | 1,310 | 37.24% | 881 | 25.04% |
+| 2023 | 3,309 | 163 | 4.93% | 1,835 | 55.45% | 1,311 | 39.62% | 1,102 | 33.30% |
+| 2024 | 2,524 | 98 | 3.88% | 1,207 | 47.82% | 1,219 | 48.30% | 795 | 31.50% |
+| 2025 | 2,268 | 77 | 3.40% | 792 | 34.92% | 1,399 | 61.68% | 828 | 36.51% |
+| 2026 (to 15 December) | 1,834 | 26 | 1.42% | 0 | 0.00% | 1,808 | 98.58% | n/a | n/a |
 
-These are 81,252 repositories, 1.23% of the total.
+These are 81,343 repositories, 1.23% of the total.
 
-They last longer. For the years 2008 to 2024, 22.88% are still active, against 2.91% of all repositories. They are also archived more often: 13.35% against 2.78%.
+They last longer. For the years 2008 to 2024, 22.92% are still active, against 2.91% of all repositories. They are also archived more often: 13.38% against 2.78%.
 
-The active share goes up with every year of creation, from 4.73% for 2008 to 48.32% for 2024. For repositories created in 2020 it is 29.51%.
+The active share goes up with every year of creation, from 4.73% for 2008 to 48.30% for 2024. For repositories created in 2020 it is 29.54%.
 
-Far fewer of them stop early: 18.60% of those created between 2008 and 2024 had their last push in the year of creation, against 80.86% of all repositories. For 2024 it is 31.51%.
+Far fewer of them stop early: 18.60% of those created between 2008 and 2024 had their last push in the year of creation, against 80.87% of all repositories. For 2024 it is 31.50%.
 
-The number of new repositories in this table peaks in 2017 at 7,514 and goes down afterwards, while the total keeps growing. Part of the fall is due to time, because a repository from 2025 has had one year to collect 10 stars and one from 2017 has had nine. This data cannot say how large that part is.
+The number of new repositories in this table peaks in 2017 at 7,513 and goes down afterwards, while the total keeps growing. Part of the fall is due to time, because a repository from 2025 has had one year to collect 10 stars and one from 2017 has had nine. This data cannot say how large that part is.
 
 ## What is wrong with these numbers
 

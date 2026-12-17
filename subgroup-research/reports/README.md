@@ -15,6 +15,7 @@ The results of the raw-data extractions, one file per research question.
 | [LICENSE against composer.json](licence-file-vs-composer.md) | How often do the two places a PHP project states its licence disagree, and how much of PHP does a count built on one of them miss? | [`licence-file-vs-composer`](../raw-data/extractions/licence-file-vs-composer.md) |
 | [The first two years of a PHP package](package-first-two-years.md) | When does a package stop being a repository and start being used? | [`package-first-two-years`](../raw-data/extractions/package-first-two-years.md) |
 | [New PHP repositories on GitHub, year by year](php-repositories-by-year.md) | How many PHP repositories are created each year, how many have been abandoned, and how many have gone twelve months without a push? | [`github-php-new-repositories`](../raw-data/extractions/github-php-new-repositories.md) |
+| [New repositories on GitHub, PHP and seven other languages](repositories-by-year-languages.md) | How does PHP compare with Python, JavaScript, TypeScript, Ruby, Java, C# and Go in repositories created each year, and in how many are abandoned or go quiet? | [`github-new-repositories-languages`](../raw-data/extractions/github-new-repositories-languages.md) |
 
 Each report lists the extractions it was built from, and each extraction links back to the reports that use it.
 

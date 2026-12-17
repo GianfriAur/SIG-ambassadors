@@ -12,7 +12,7 @@ Each repository has one creation date, so it is counted in one year only. The st
 
 | Group | Rule | Search qualifiers |
 |---|---|---|
-| New | created in the year, forks excluded | `language:PHP created:YYYY-01-01..YYYY-12-31` |
+| New | created in the year, forks excluded | `language:PHP created:YYYY-01-01..YYYY-12-31`, ending at 2026-12-15 for 2026 |
 | Archived | marked read-only by its owner, counted as abandoned | the above plus `archived:true` |
 | Quiet | not archived, last push before 2025-12-15 | the above plus `archived:false pushed:<2025-12-15` |
 | Active | not archived, pushed on or after 2025-12-15 | the above plus `archived:false pushed:>=2025-12-15` |
@@ -20,7 +20,7 @@ Each repository has one creation date, so it is counted in one year only. The st
 
 The search leaves forks out unless `fork:true` is added, so no qualifier is needed for that.
 
-The cutoff is twelve months before the collection. To run this again on another day, move `CUTOFF` with it.
+Repositories are counted up to 2026-12-15, the last full day before the collection, and the cutoff is twelve months before that. To run this again on another day, move `LAST_DAY` and `CUTOFF` together.
 
 ### Method
 
@@ -60,6 +60,7 @@ declare(strict_types=1);
 
 const FIRST_YEAR  = 2008;
 const LAST_YEAR   = 2026;
+const LAST_DAY    = '2026-12-15';   // the last full day before the collection
 const CUTOFF      = '2025-12-15';   // twelve months before the collection
 const POPULATIONS = ['all' => '', 'stars10' => ' stars:>=10'];
 const OUTPUT      = 'php_by_year.json';
@@ -103,7 +104,7 @@ foreach (POPULATIONS as $population => $filter) {
         if (isset($rows[$population][$year])) {
             continue;
         }
-        $base = "language:PHP created:{$year}-01-01..{$year}-12-31{$filter}";
+        $base = "language:PHP created:{$year}-01-01.." . min("{$year}-12-31", LAST_DAY) . $filter;
         $row  = [
             'created'  => countMatches($base),
             'archived' => countMatches("{$base} archived:true"),
@@ -126,9 +127,9 @@ foreach (POPULATIONS as $population => $filter) {
 
 ## Results
 
-**collected: 2026-12-15, the count of stopped by the following year on 2026-12-16**
+**collected: 2026-12-16**
 
-6,593,659 repositories, of which 81,252 have at least 10 stars. The three groups add up to the total in 36 of the 38 rows. The other two are 2023, off by 1, and 2026, off by 4, both in the count of every repository. The data is live and the queries of a year run several seconds apart.
+6,593,768 repositories, of which 81,343 have at least 10 stars. The three groups add up to the total in 37 of the 38 rows. The other one is 2019 in the count of every repository, off by 1. The data is live and the queries of a year run several seconds apart.
 
 The figures are in [New PHP repositories on GitHub, year by year](../../reports/php-repositories-by-year.md).
 
