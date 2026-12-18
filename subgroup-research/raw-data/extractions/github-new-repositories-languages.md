@@ -1,10 +1,10 @@
-# GitHub repositories by year of creation, eight languages
+# GitHub repositories by year of creation and language
 
 **Source:** [GitHub REST API](../sources.md#15-github-rest-api). [Open the search endpoint documentation](https://docs.github.com/en/rest/search/search#search-repositories).
 
 **data freshness: live, the API answers from current state**
 
-The counts of [GitHub PHP repositories by year of creation](github-php-new-repositories.md), taken for PHP, Python, JavaScript, TypeScript, Ruby, Java, C# and Go with the same queries and the same dates.
+The counts of [GitHub PHP repositories by year of creation](github-php-new-repositories.md), taken for PHP, Python, JavaScript, TypeScript, Ruby, Java, C#, Go, Rust and Kotlin with the same queries and the same dates.
 
 ### Definitions
 
@@ -30,7 +30,7 @@ Some searches over a whole year are too heavy for the API. It answers with a par
 
 ### Collector
 
-`count_languages.php`, run with `php count_languages.php`. It makes about 1,500 requests and takes between four and five hours without a token. A number of minutes can be given as argument, and the script stops at the end of the year it is working on. Finished years are kept in the output file, so the next run resumes from there.
+`count_languages.php`, run with `php count_languages.php`. It makes about 1,900 requests and takes between five and six hours without a token. A number of minutes can be given as argument, and the script stops at the end of the year it is working on. Finished years are kept in the output file, so the next run resumes from there.
 
 ```php
 <?php
@@ -47,7 +47,7 @@ declare(strict_types=1);
  * creation, so the twelve months without a push run out in the following year.
  */
 
-const LANGUAGES   = ['PHP', 'Python', 'JavaScript', 'TypeScript', 'Ruby', 'Java', 'C#', 'Go'];
+const LANGUAGES   = ['PHP', 'Python', 'JavaScript', 'TypeScript', 'Ruby', 'Java', 'C#', 'Go', 'Rust', 'Kotlin'];
 const FIRST_YEAR  = 2008;
 const LAST_YEAR   = 2026;
 const LAST_DAY    = '2026-12-15';   // same end date as the PHP collection
@@ -164,10 +164,10 @@ fwrite(STDERR, "complete\n");
 
 ## Results
 
-**collected: 2026-12-16**
+**collected: 2026-12-16 and 2026-12-17**
 
-The collection holds 304 rows: eight languages, nineteen years, two populations. The three groups add up to the total in 295 of them. The largest difference is 16, for Python in 2026, on 13,453,686 repositories.
+The collection holds 380 rows: ten languages, nineteen years, two populations. The three groups add up to the total in 370 of them. The largest difference is 16, for Python in 2026, on 13,453,686 repositories.
 
-The figures are in [New repositories on GitHub, PHP and seven other languages](../../reports/repositories-by-year-languages.md).
+The figures are in [New repositories on GitHub, PHP and other languages](../../reports/repositories-by-year-languages.md).
 
 Back to the [source list](../sources.md), the [list of extractions](../sources.md#2-extractions) or the [reports index](../../reports/README.md).
